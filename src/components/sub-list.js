@@ -31,9 +31,9 @@ export default function SubList(props) {
     <Box >
       <SearchBox query={props.query} f={event => { props.setQuery(event.target.value) }}></SearchBox>
       <Filter branch={props.branch} setBranch={props.setBranch} semester={props.semester} setSemester={props.setSemester} type={props.type} setType={props.setType} />
-      <Alert severity="info" sx={{ width: '78em', mx: 'auto', my: 2, maxWidth: '90%' }} className='push-container'>
+      {/* <Alert severity="info" sx={{ width: '78em', mx: 'auto', my: 2, maxWidth: '90%' }} className='push-container'>
         Due to change in the official syllabus, we got rid of the old data. New first year syllabus has been fully added.
-      </Alert>
+      </Alert> */}
       <Box
         sx={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', maxWidth: '75em', mx: "auto" }}
       >

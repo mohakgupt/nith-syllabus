@@ -1725,5 +1725,1457 @@
             "Enhance reading and writing skills in a professional context.",
             "Use language lab tools to develop communication competence."
         ]
+    },
+    {
+        "code": "EC-211",
+        "title": "Digital Electronics and Logic Design",
+        "credits": {
+            "c": 3,
+            "l": 3,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Introduction",
+                "topics": [
+                    "Analog versus digital",
+                    "Number systems",
+                    "Binary arithmetic: addition, subtraction, multiplication and division",
+                    "Diminished radix and radix complements",
+                    "BCD, Excess-3, Gray and Hamming codes",
+                    "Error detection and correction",
+                    "Digital-to-analog converter",
+                    "Analog-to-digital converter"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Logic Gates and Logic Families",
+                "topics": [
+                    "Digital logic gates",
+                    "Characteristics of logic families",
+                    "RTL, DTL, TTL, ECL, MOS and CMOS logic families",
+                    "Working and characteristics of logic families"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Combinational Logic Design",
+                "topics": [
+                    "Boolean algebra, basic theorems and properties",
+                    "Representation of functions in SOP and POS forms",
+                    "NAND and NOR implementation",
+                    "Minimization using Karnaugh-map, tabulation and VEM methods",
+                    "Iterative consensus and generalized consensus methods",
+                    "Design of combinational circuits"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "MSI and PLD Components",
+                "topics": [
+                    "Binary adder and subtractor",
+                    "Decoders and encoders",
+                    "Multiplexer and demultiplexer circuits",
+                    "Programmable Read Only Memory",
+                    "Programmable Logic Arrays",
+                    "Programmable Array Logic",
+                    "Implementation of combinatorial logic using these devices",
+                    "Semiconductor memories"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Sequential Logic Design",
+                "topics": [
+                    "Introduction and classification of sequential circuits",
+                    "Latches and flip-flops",
+                    "Excitation tables and interconversion of flip-flops",
+                    "Design of synchronous and asynchronous sequential circuits",
+                    "Registers and counters",
+                    "Finite state machine"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "Digital Design",
+                "authors": "M. Morris Mano, Prentice Hall of India"
+            },
+            {
+                "id": 2,
+                "title": "Digital Principle and Applications",
+                "authors": "Malvino and Leach, Tata Mc-Graw Hill"
+            },
+            {
+                "id": 3,
+                "title": "Fundamentals of Digital Electronics",
+                "authors": "Anand Kumar, Prentice Hall of India"
+            },
+            {
+                "id": 4,
+                "title": "Modern Digital Electronic",
+                "authors": "R. P. Jain, Tata Mc-Graw Hill"
+            },
+            {
+                "id": 5,
+                "title": "Digital Systems: Principles and Applications",
+                "authors": "R. J. Tocci, Prentice Hall"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Understand the concept of digital system.",
+            "Apply principles of minimization techniques to simplify digital functions.",
+            "Design and analyse the combinational electronic circuit based on digital logic.",
+            "Design and analyse the sequential electronic circuit based on digital logic."
+        ]
+    },
+    {
+        "code": "EC-212",
+        "title": "Analog Electronics",
+        "credits": {
+            "c": 3,
+            "l": 3,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Low Frequency Transistor Amplifier",
+                "topics": [
+                    "Equivalent circuit of BJT using h-parameters for CB, CE and CC configurations",
+                    "Calculation of transistor parameters for CB, CE and CC using h-parameters",
+                    "Comparison of transistor amplifier configurations"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Multistage Amplifier",
+                "topics": [
+                    "General cascaded system",
+                    "RC-coupled amplifier and its frequency response",
+                    "Merits and demerits",
+                    "Cascade amplifier",
+                    "Darlington compound configuration",
+                    "Multistage frequency effect"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "High Frequency Response of Transistor Amplifier",
+                "topics": [
+                    "High-frequency model for CE configuration",
+                    "Approximate CE high-frequency model with resistive load",
+                    "CE short-circuit current gain",
+                    "High-frequency current gain with resistive load"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Large Signal Amplifier",
+                "topics": [
+                    "Analysis and design of Class A, B, AB and C amplifiers",
+                    "Push-pull amplifiers",
+                    "Transformer-less output stages",
+                    "Distortion calculations"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Tuned Amplifier",
+                "topics": [
+                    "General behaviour of tuned amplifiers",
+                    "Series and parallel resonant circuits",
+                    "Circuit impedance at resonance",
+                    "Variation of impedance with frequency",
+                    "Q factor of a circuit and coil",
+                    "Bandwidth of series and parallel resonant circuits"
+                ]
+            },
+            {
+                "id": 6,
+                "title": "Feedback Amplifier",
+                "topics": [
+                    "Feedback concept",
+                    "Characteristics of negative and positive feedback",
+                    "Effect of feedback on input impedance, output impedance, gain, noise and frequency response"
+                ]
+            },
+            {
+                "id": 7,
+                "title": "Oscillators",
+                "topics": [
+                    "Classification of oscillators",
+                    "Frequency stability of oscillatory circuits",
+                    "Hartley oscillator",
+                    "Colpitt oscillator",
+                    "Clapp oscillator",
+                    "Crystal oscillator",
+                    "Phase-shift oscillator",
+                    "Wien-bridge oscillator"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "Integrated Electronics: Analog and Digital Circuits and Systems",
+                "authors": "J. Millman and C. Halkias, McGraw-Hill, Inc."
+            },
+            {
+                "id": 2,
+                "title": "Electronic Devices & Circuit Theory",
+                "authors": "R. Boylestad and L. Nashelsky, Pearson"
+            },
+            {
+                "id": 3,
+                "title": "Microelectronic Circuits",
+                "authors": "A. Sedra and K. Smith, Oxford University Press"
+            },
+            {
+                "id": 4,
+                "title": "Electronic Fundamental Applications: Integrated and Discrete Systems",
+                "authors": "J. D. Ryder, Prentice Hall"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Develop the ability to analyze and design analog electronic circuits using discrete components.",
+            "Understand the use of small-signal models to predict gain and behaviour in transistor amplifier.",
+            "Describe the design trade-offs in analog amplifier circuits.",
+            "Design tuned amplifiers and apply them in a communications system."
+        ]
+    },
+    {
+        "code": "EC-213",
+        "title": "Communication Theory",
+        "credits": {
+            "c": 3,
+            "l": 3,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Frequency and Time Domain Representation and Analysis",
+                "topics": [
+                    "Introduction to information, messages and signals",
+                    "Classification of signals",
+                    "Discrete and continuous spectrum",
+                    "Power spectrum and energy density spectrum",
+                    "Dirac delta functions",
+                    "Sampling theory and approximations",
+                    "Convolution of signals",
+                    "LTI systems"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Random Signal Theory",
+                "topics": [
+                    "Discrete probability theory",
+                    "Continuous random variables",
+                    "Statistically independent random variables",
+                    "Probability density functions of sums",
+                    "Transformation of density functions",
+                    "Ergodic process",
+                    "Correlation functions",
+                    "Spectral density",
+                    "White noise"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Noise",
+                "topics": [
+                    "Atmospheric, thermal, shot and partition noise",
+                    "Noise figure and experimental determination of noise figure",
+                    "Shot noise in temperature-limited diodes and space-charge-limited diodes",
+                    "Pulse response",
+                    "Digital noise"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Transmission Through Networks",
+                "topics": [
+                    "Networks with random input",
+                    "Auto-correlations",
+                    "Spectral density and probability density input-output relationships",
+                    "Optimum system and non-linear systems",
+                    "Maximum criterion",
+                    "Equivalent noise bandwidth"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Basic Information Theory",
+                "topics": [
+                    "Definition and units of information",
+                    "Entropy and uncertainty",
+                    "Information rate of communication",
+                    "Redundancy",
+                    "Relation between system capacity and information content of messages",
+                    "Shannon's theorem",
+                    "Discrete noisy channel",
+                    "Channel capacity for different discrete channels"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "Elements of Communication Theory",
+                "authors": "J. C. Hancock, McGraw-Hill Education Publisher"
+            },
+            {
+                "id": 2,
+                "title": "Principles of Communication System",
+                "authors": "Taub & Schilling, McGraw-Hill Education Publisher"
+            },
+            {
+                "id": 3,
+                "title": "Communication Systems",
+                "authors": "S. Haykin, Wiley Publication"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Perform the time and frequency domain analysis of the signals in a communication system.",
+            "Analyze the performance of communication system and the need of information theory for information transfer.",
+            "Select the blocks in a design of communication system and system capacity."
+        ]
+    },
+    {
+        "code": "EC-214",
+        "title": "VLSI Technology",
+        "credits": {
+            "c": 3,
+            "l": 3,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Introduction to VLSI",
+                "topics": [
+                    "Concept of miniaturization of electronic systems and its impact on characterization"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Monolithic Fabrication Techniques",
+                "topics": [
+                    "Crystal growth: sources of silicon, single-crystalline and polycrystalline silicon, purity requirements for electronics industry, electronics-grade silicon production",
+                    "Crystal growth techniques: Bridgeman, float-zone, Czochralski and modified Czochralski methods",
+                    "Refining, silicon wafer preparation and crystal defects",
+                    "Epitaxial process: need of epitaxial layer, vapour-phase epitaxy, reactor design, chemistry, transport mechanism, doping and auto-doping, selective epitaxy, defects, molecular beam epitaxy and recent trends",
+                    "Oxidation: importance, techniques, growth mechanism and kinetics, factors affecting growth, silicon oxidation model, dry and wet oxidation, oxidation-induced faults and recent trends",
+                    "Lithography: basic steps, optical, electron-beam, X-ray and ion-beam lithography, resists, mask preparation and printing techniques",
+                    "Etching: performance metrics, wet and dry etching, ion-beam or ion-milling, sputter-ion plasma etching, reactive-ion etching and etching-induced defects",
+                    "Diffusion and ion implantation: mechanisms, reactor, diffusion profile and kinetics, dopants, impurity distribution, properties of ion implantation, low- and high-energy implantation",
+                    "Metallization: desired properties, choices and techniques including vacuum evaporation and sputtering"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Packaging of VLSI Chip",
+                "topics": [
+                    "Introduction to packaging",
+                    "Packaging process",
+                    "Package design considerations",
+                    "Various package types"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Isolation Techniques in Monolithic Components",
+                "topics": [
+                    "Isolation techniques in diodes, BJT and MOSFETs, including enhancement and depletion modes"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Monolithic Components – Prototype Fabrication",
+                "topics": [
+                    "Prototype fabrication of diodes",
+                    "NPN and PNP BJT",
+                    "MOSFETs in enhancement and depletion modes",
+                    "n-MOS, p-MOS and CMOS",
+                    "Resistors and capacitors"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "VLSI Technology",
+                "authors": "S. M. Sze, Tata Mc-Graw Hill"
+            },
+            {
+                "id": 2,
+                "title": "VLSI Fabrication Principles",
+                "authors": "S. K. Gandhi, John Willey & Sons"
+            },
+            {
+                "id": 3,
+                "title": "Integrated Circuits",
+                "authors": "K. R. Botkar, Khanna Publishers"
+            },
+            {
+                "id": 4,
+                "title": "Micromachined Transducer",
+                "authors": "G. T. A. Kovacs, McGraw Hill, 1998"
+            },
+            {
+                "id": 5,
+                "title": "Principles of Microelectronics Technology",
+                "authors": "D. Nagchoudhary, PHI"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Identify the material properties and ambient conditions for chips fabrication.",
+            "Describe the analysis of technology scaling.",
+            "Understand the complexities involved in the integrated circuits.",
+            "Apply principles to identify and analyze the various steps for the fabrication of various components.",
+            "Assess the various reliability issues in VLSI technology."
+        ]
+    },
+    {
+        "code": "EC-215",
+        "title": "Network Analysis and Synthesis",
+        "credits": {
+            "c": 2,
+            "l": 2,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Network Theorems",
+                "topics": [
+                    "Superposition and reciprocity theorems",
+                    "Thevenin's and Norton's theorems",
+                    "Millman's theorem",
+                    "Maximum power transfer theorem",
+                    "Compensation theorem",
+                    "Tellegen's theorem",
+                    "Analysis of circuits using theorems"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Transient Analysis of Networks",
+                "topics": [
+                    "Network elements",
+                    "Transient response of R-L, R-C and R-L-C circuits for DC and sinusoidal excitation",
+                    "Initial conditions",
+                    "Solution using differential-equation approach and Laplace-transform method"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Network Analysis",
+                "topics": [
+                    "State-variable method",
+                    "Analytic and numerical solutions",
+                    "Two-port networks",
+                    "Graph-theoretic analysis for large-scale networks",
+                    "Formulation and solution of network graph of simple networks",
+                    "State-space representation",
+                    "Analysis using PSPICE"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Network Synthesis",
+                "topics": [
+                    "Network realizability",
+                    "Causality and stability",
+                    "Hurwitz polynomials",
+                    "Positive-real functions",
+                    "Properties of RC, RL and LC networks",
+                    "Foster and Cauer forms of realization",
+                    "Transmission zeroes",
+                    "Synthesis of transfer functions"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "Network Analysis and Synthesis",
+                "authors": "Franklin F. Kuo, Wiley, Second edition, 2006"
+            },
+            {
+                "id": 2,
+                "title": "Network Analysis",
+                "authors": "M. E. Van Valkenburg, Pearson, 3rd edition, 2015"
+            },
+            {
+                "id": 3,
+                "title": "Network and Systems",
+                "authors": "D. Roy-Choudhary, New Age, Second edition, 2013"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Apply different network theorems to solve complex circuit problems.",
+            "Identify the transient and steady state response of different types of circuits.",
+            "Solve network problems using graphical method.",
+            "Realise the network for a given response."
+        ]
+    },
+    {
+        "code": "MA-218",
+        "title": "Numerical Analysis and Statistics",
+        "credits": {
+            "c": 3,
+            "l": 3,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ma"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Introduction to Complex Numbers",
+                "topics": [
+                    "Applications of De Moivre's theorem",
+                    "Exponential, circular, hyperbolic and logarithmic functions of a complex variable",
+                    "Inverse hyperbolic functions",
+                    "Real and imaginary parts of circular and hyperbolic functions"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Functions of Complex Variable",
+                "topics": [
+                    "Limit and derivative of complex functions",
+                    "Cauchy-Riemann equations",
+                    "Analytic functions and applications",
+                    "Complex integration",
+                    "Cauchy's theorem and integral formula",
+                    "Series of complex functions",
+                    "Taylor series",
+                    "Singularities and Laurent's series",
+                    "Cauchy's residue theorem and its application to evaluation of real definite integrals"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Interpolation",
+                "topics": [
+                    "Least-square curve fit",
+                    "Finite differences and difference operators",
+                    "Newton's interpolation formulae",
+                    "Gauss forward and backward formulae",
+                    "Lagrange's interpolation"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Numerical Integration and Differentiation",
+                "topics": [
+                    "Trapezoidal and Simpson's 1/3 and 3/8 rules",
+                    "Taylor-series method",
+                    "Picard's method",
+                    "Euler's method",
+                    "Modified Euler's method",
+                    "Runge-Kutta method"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Numerical Solution of Linear and Non-Linear Equations",
+                "topics": [
+                    "Non-linear equations: bisection, regula falsi, Newton-Raphson and iteration methods",
+                    "Linear equations: Jacobi and Gauss-Seidel iteration methods"
+                ]
+            },
+            {
+                "id": 6,
+                "title": "Probability and Statistics",
+                "topics": [
+                    "Review of probability",
+                    "Conditional probability and sampling theorems",
+                    "Discrete and continuous probability distributions",
+                    "Probability mass and probability density functions",
+                    "Distribution function",
+                    "Binomial, Poisson and normal distributions"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "Complex Variables and Applications",
+                "authors": "R. V. Churchill, T. J. Brown and R. F. Verhey, McGraw Hill"
+            },
+            {
+                "id": 2,
+                "title": "A First Course in Complex Analysis with Applications",
+                "authors": "Dennis D. Zill and P. D. Shanahan, Jones and Bartlett"
+            },
+            {
+                "id": 3,
+                "title": "Numerical Methods for Scientific and Engineering Computations",
+                "authors": "M. K. Jain, S. R. K. Iyenger and R. K. Jain, New Age International Publishers, New Delhi"
+            },
+            {
+                "id": 4,
+                "title": "Numerical Methods for Engineers and Scientists",
+                "authors": "J. D. Hoffman, 2nd edition, CRC Press"
+            },
+            {
+                "id": 5,
+                "title": "Numerical Analysis: Mathematics and Scientific Computing",
+                "authors": "D. Kincaid and W. Cheney, 3rd edition, American Mathematical Society"
+            },
+            {
+                "id": 6,
+                "title": "Probability and Statistics for Engineers and Scientists",
+                "authors": "R. E. Walpole, S. L. Myers and K. Ye, Pearson"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Understand and analyze the concept of numerical solution of linear and non-linear equations, ordinary differential equations and functions of complex variables.",
+            "Identify an appropriate technique to solve linear and non-linear equations and ordinary differential equations.",
+            "Formulate problems on related topics and solve analytically.",
+            "Apply the concepts of linear and non-linear equations, differential equations and complex analysis in various engineering problems.",
+            "Apply the concepts of probability theory in various engineering problems and demonstrate the concepts through examples and applications."
+        ]
+    },
+    {
+        "code": "EC-216",
+        "title": "Digital Electronics and Logic Design Lab",
+        "credits": {
+            "c": 1,
+            "l": 0,
+            "t": 0,
+            "p": 2
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Digital Logic Experiments",
+                "topics": [
+                    "Study logic gates and verify their truth tables",
+                    "Realize AND and OR gates using diodes and resistors",
+                    "Realize AND and OR gates using universal gates"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Combinational Logic Experiments",
+                "topics": [
+                    "Design and implement half-adder and full-adder circuits and verify their truth tables",
+                    "Design and implement half-subtractor and full-subtractor circuits and verify their truth tables",
+                    "Design 4-bit binary-to-Gray and Gray-to-binary code converters",
+                    "Design BCD-to-Excess-3 and Excess-3-to-BCD code converters",
+                    "Design 2-bit magnitude comparator using basic gates",
+                    "Design 8-bit magnitude comparator using IC 7485",
+                    "Design multiplexer and demultiplexer using logic gates and study IC 74150 and IC 74154",
+                    "Implement Boolean functions using multiplexers",
+                    "Design encoder and decoder using logic gates and study IC 7445 and IC 74147"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Sequential Logic Experiments",
+                "topics": [
+                    "Realize SR, JK, D and T flip-flops using gates",
+                    "Design and implement a 3-bit synchronous up-counter",
+                    "Design and implement a 3-bit asynchronous up/down counter",
+                    "Design BCD-to-seven-segment display decoder using IC 7447"
+                ]
+            }
+        ],
+        "textbooks": [],
+        "refbooks": [],
+        "outcomes": [
+            "Understand digital signals, applications of ICs and logic circuits.",
+            "Develop skills for designing combinational logic circuits and their practical implementation on breadboard.",
+            "Analyze, design and implement sequential logic circuits."
+        ]
+    },
+    {
+        "code": "EC-217",
+        "title": "Analog Electronics Lab",
+        "credits": {
+            "c": 1,
+            "l": 0,
+            "t": 0,
+            "p": 2
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Oscillator Experiments",
+                "topics": [
+                    "Study the working of Hartley oscillator and measure the frequency of oscillations",
+                    "Study the working of Colpitt's oscillator and measure the frequency of oscillations",
+                    "Study the functioning of crystal oscillator and measure the frequency of oscillations"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Amplifier and Feedback Experiments",
+                "topics": [
+                    "Study the frequency response of two-stage RC-coupled amplifier and find the voltage gain",
+                    "Identify the type of feedback used in an amplifier and determine the voltage gain",
+                    "Study the push-pull amplifier and plot its frequency response",
+                    "Study the transformer-coupled amplifier and determine its frequency response",
+                    "Study the voltage gain and frequency response of FET amplifier"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Multivibrator Experiments",
+                "topics": [
+                    "Study astable, monostable and bistable multivibrators and their timing parameters"
+                ]
+            }
+        ],
+        "textbooks": [],
+        "refbooks": [],
+        "outcomes": [
+            "Analyze and design analog electronic circuits using discrete components.",
+            "Design and implement an analog circuit project application utilizing knowledge and skills learned.",
+            "Establish the biasing of an FET amplifier.",
+            "Calculate power efficiency of large-signal amplifier."
+        ]
+    },
+    {
+        "code": "EC-218",
+        "title": "Electronics Workshop",
+        "credits": {
+            "c": 1,
+            "l": 0,
+            "t": 0,
+            "p": 2
+        },
+        "semesters": [
+            3
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Electronic Components and Circuit Diagrams",
+                "topics": [
+                    "Identify electronic components and their specifications, functionality, type, size, colour coding, package, symbol and cost",
+                    "Identify active, passive, electrical, electronic and electromechanical components, wires, cables, connectors, fuses, switches, relays, crystals, displays, fasteners and heat sinks",
+                    "Draw electronic circuit diagrams using BIS/IEEE symbols",
+                    "Introduction to EDA tools",
+                    "Interpret datasheets of discrete components and ICs",
+                    "Estimation and costing"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Testing Instruments and Tools",
+                "topics": [
+                    "Familiarization with multimeter, function generator, power supply and CRO",
+                    "Familiarization with soldering iron, desoldering pump, pliers, cutters, wire strippers, screwdrivers, tweezers and crimping tool",
+                    "Use hot-air soldering and desoldering station",
+                    "Test resistors, capacitors, diodes, transistors, UJT and JFET using a multimeter"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Interconnection and PCB Fabrication",
+                "topics": [
+                    "Interconnection methods: breadboard, wrapping, crimping and soldering",
+                    "Selection of soldering materials and safety precautions",
+                    "Soldering practice on connectors and general-purpose PCB",
+                    "Printed circuit board types: single-sided, double-sided and PTH",
+                    "PCB processing methods",
+                    "Design and fabricate a single-sided PCB for a simple circuit using manual ferric-chloride etching and drilling"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Mini Project",
+                "topics": [
+                    "Design and assemble an electronic circuit or system on a general-purpose PCB",
+                    "Test and demonstrate the functioning of the assembled circuit or system"
+                ]
+            }
+        ],
+        "textbooks": [],
+        "refbooks": [],
+        "outcomes": [
+            "Identify and test active and passive electronic components.",
+            "Test, assemble, disassemble and repair electronic hardware systems.",
+            "Use electronic workshop tools efficiently and effectively."
+        ]
+    },
+    {
+        "code": "EC-221",
+        "title": "Linear Integrated Circuits",
+        "credits": {
+            "c": 3,
+            "l": 3,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            4
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Differential and Cascode Amplifiers",
+                "topics": [
+                    "Emitter-coupled differential amplifiers and their circuit configurations",
+                    "FET differential amplifier",
+                    "Differential amplifier with swamping resistor",
+                    "Constant-current bias and current mirror",
+                    "Cascade differential amplifier stages",
+                    "Level translator",
+                    "Cascode configuration"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Introduction to Operational Amplifiers",
+                "topics": [
+                    "Basic operational amplifier and its schematic symbol",
+                    "Block diagram representation of OP-AMP",
+                    "Power-supply requirements of an OP-AMP",
+                    "Evolution of OP-AMP",
+                    "Specifications of a typical OP-AMP (741)"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Practical OP-AMP and Frequency Response",
+                "topics": [
+                    "Input offset voltage, input bias current and input offset current",
+                    "Total output offset voltage, thermal drift and error voltage",
+                    "Variation of OP-AMP parameters with temperature and supply voltage",
+                    "Supply voltage rejection ratio (SVRR)",
+                    "Measurement of CMRR and OP-AMP parameters",
+                    "Frequency response of compensator networks",
+                    "Open-loop voltage gain as a function of frequency",
+                    "Slew rate, its causes and effects in applications"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Operational Amplifier Configurations and Linear Applications",
+                "topics": [
+                    "Open-loop OP-AMP configurations and differential amplifier",
+                    "Inverting and non-inverting amplifiers",
+                    "Negative-feedback configurations",
+                    "Voltage followers and high-input-impedance configuration",
+                    "Differential amplifiers",
+                    "Closed-loop frequency response and circuit stability",
+                    "Single-supply operation of OP-AMP",
+                    "Summing, scaling and averaging amplifiers",
+                    "Voltage-to-current and current-to-voltage converters",
+                    "Integrators and differentiators",
+                    "Logarithmic and anti-logarithmic amplifiers"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Active Filters and Oscillators",
+                "topics": [
+                    "Advantages and classification of active filters",
+                    "Response characteristics of Butterworth, Chebyshev and causal filters",
+                    "First-order and second-order Butterworth low-pass and high-pass filters",
+                    "Band-pass and band-reject filters",
+                    "Oscillator principles and types",
+                    "Phase-shift, Wien-bridge and quadrature oscillators",
+                    "Square-wave, triangular-wave and sawtooth-wave generators",
+                    "Voltage-controlled oscillator"
+                ]
+            },
+            {
+                "id": 6,
+                "title": "Comparators and Converters",
+                "topics": [
+                    "Basic comparator and its characteristics",
+                    "Zero-crossing detector",
+                    "Voltage limiters, clippers and clampers",
+                    "Small-signal half-wave and full-wave rectifiers",
+                    "Sample-and-hold circuit",
+                    "Analog-to-digital converter (ADC)",
+                    "Digital-to-analog converter (DAC)"
+                ]
+            },
+            {
+                "id": 7,
+                "title": "Voltage Regulators",
+                "topics": [
+                    "Fixed voltage regulator",
+                    "Adjustable voltage regulators",
+                    "Switching regulators",
+                    "Special regulators"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "OP-AMP and Linear Integrated Circuits",
+                "authors": "Ramakant A. Gayakwad, PHI Publication"
+            },
+            {
+                "id": 2,
+                "title": "Design with Operational Amplifiers and Analog Integrated Circuits",
+                "authors": "Sergio Franco, TMH"
+            },
+            {
+                "id": 3,
+                "title": "Integrated Electronics: Analog and Digital Circuits and Systems",
+                "authors": "Millman and Halkias, TMH"
+            },
+            {
+                "id": 4,
+                "title": "Linear Integrated Circuits",
+                "authors": "D. Choudhari and S. Jain, New Age International Limited"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Understand and design basic circuits using OP-AMP and perform operations and troubleshooting.",
+            "Learn how to detect, amplify, store, create and manipulate signals using operational amplifiers.",
+            "Design and analyze the responses of IC-based circuits in power management, signal conditioning, and analog and digital communication.",
+            "Develop IC-based projects in the above areas."
+        ]
+    },
+    {
+        "code": "EC-222",
+        "title": "Analog Communication Systems",
+        "credits": {
+            "c": 3,
+            "l": 3,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            4
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Modulation Techniques",
+                "topics": [
+                    "Frequency bands used for communication",
+                    "Types of communication and need for modulation",
+                    "Introduction to AM, FM and PM",
+                    "Frequency spectrum and representation of AM waves",
+                    "Power relation in AM waves",
+                    "Need and description of SSB",
+                    "Suppression of carrier and unwanted sidebands",
+                    "Independent sideband system",
+                    "Vestigial sideband system",
+                    "Mathematical representation of FM",
+                    "Phase modulation",
+                    "Comparison between analog and digital modulation",
+                    "Wideband and narrowband FM"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "AM Transmitters and Receivers",
+                "topics": [
+                    "Generation of AM",
+                    "Low-level and high-level modulation",
+                    "AM transmitter block diagram and modulator circuits",
+                    "DSB-SC modulator",
+                    "Tuned radio-frequency (TRF) receiver",
+                    "Superheterodyne receiver",
+                    "RF section and characteristics",
+                    "Mixers, frequency changing and tracking",
+                    "IF rejection and IF amplifiers",
+                    "Detection and automatic gain control (AGC)",
+                    "AM receiver characteristics"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "FM Transmitters and Receivers",
+                "topics": [
+                    "Basic requirements and generation of FM",
+                    "Direct FM methods",
+                    "Variable-capacitor, varactor-diode, FET-reactance and transistor-reactance modulators",
+                    "Pre-emphasis",
+                    "Direct FM modulator and AFC in reactance modulator",
+                    "Disadvantages of direct method",
+                    "Indirect modulators",
+                    "RC phase-shift modulators and Armstrong FM system",
+                    "Limiters",
+                    "Single- and double-tuned demodulators",
+                    "Balanced-slope detector",
+                    "Foster-Seeley or phase discriminator",
+                    "De-emphasis and ratio detector",
+                    "FM receiver block diagram, RF amplifiers and receiver characteristics"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "SSB Transmitters and Receivers",
+                "topics": [
+                    "Generation of SSB",
+                    "Balanced modulator circuit",
+                    "Filter method",
+                    "Phase-shift method",
+                    "Third method",
+                    "Phase-cancellation method",
+                    "Demodulation of SSB",
+                    "Product demodulator",
+                    "Diode detection technique of SSB"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Pulse Modulation Techniques",
+                "topics": [
+                    "Pulse-amplitude modulation and demodulation",
+                    "Pulse-width modulation and demodulation",
+                    "Pulse-position modulation and demodulation",
+                    "Sampling theorem",
+                    "Time-division multiplexing",
+                    "Frequency-division multiplexing"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "Electronic Communication Systems",
+                "authors": "G. Kennedy, McGraw-Hill Education Publisher"
+            },
+            {
+                "id": 2,
+                "title": "Principles of Communication Systems",
+                "authors": "Taub and Schilling, McGraw-Hill Education Publisher"
+            },
+            {
+                "id": 3,
+                "title": "Electronic Communication Systems",
+                "authors": "S. Haykin, Wiley India Pvt. Limited"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Differentiate AM and FM transmission.",
+            "Analyze various methods of baseband/bandpass analog transmission and detection.",
+            "Gain knowledge of the components of an analog communication system."
+        ]
+    },
+    {
+        "code": "EC-223",
+        "title": "Microprocessors and Microcontrollers",
+        "credits": {
+            "c": 3,
+            "l": 3,
+            "t": 0,
+            "p": 0
+        },
+        "semesters": [
+            4
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "8085 Architecture and Organisation",
+                "topics": [
+                    "Introduction to microprocessor and microcomputer system",
+                    "Microprocessor operations",
+                    "Internal architecture of 8085",
+                    "System bus",
+                    "Pin description of 8085",
+                    "Need and generation of control signals",
+                    "Types of registers",
+                    "Timing and control unit"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Instruction Set of 8085",
+                "topics": [
+                    "Instruction formats and addressing modes",
+                    "Timing effect of addressing modes",
+                    "Instruction-set classification",
+                    "Instruction cycle and machine cycles",
+                    "Timing diagram",
+                    "Stack and subroutine",
+                    "Interrupt types and interrupt systems",
+                    "Polling and interrupt control logic",
+                    "Assembly-language programming"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Memory and I/O Devices Interface",
+                "topics": [
+                    "Serial and parallel communication interface",
+                    "Hardware description of registers, RAM, ROM and secondary memories",
+                    "DMA controller",
+                    "Memory-mapped I/O and I/O-mapped I/O",
+                    "Generating control signals",
+                    "Interfacing 2K × 8 EPROM and 2K × 8 RAM",
+                    "Interfacing I/O ports to 8085",
+                    "Handshake signals",
+                    "Block diagram and working of PPI-8255",
+                    "Interfacing 8255 to 8085 and LED interface"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Introduction to 8051 Microcontroller",
+                "topics": [
+                    "Comparison of microprocessors and microcontrollers",
+                    "Architecture of 8051",
+                    "Special-function and general-purpose registers",
+                    "Pin diagram of 8051",
+                    "Instruction set and addressing modes",
+                    "Role of PC and DPTR",
+                    "Flags and PSW",
+                    "CPU, registers, RAM and ROM organization",
+                    "Special-function registers",
+                    "I/O pins, ports and circuits",
+                    "External memory",
+                    "Counters and timers",
+                    "Serial transmission and interrupt programming"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Timer/Counter and Serial Communication in 8051",
+                "topics": [
+                    "Timer registers: Timer0 and Timer1",
+                    "Configuration of TMOD and TCON registers",
+                    "Timer Mode 1 and Mode 2 programming",
+                    "Counter mode",
+                    "Serial communication modes and protocols",
+                    "RS-232 pin configuration and connection",
+                    "Serial-port programming for transmitting and receiving characters using assembly language"
+                ]
+            },
+            {
+                "id": 6,
+                "title": "Programming and Applications of 8051",
+                "topics": [
+                    "Assembly-language programming",
+                    "Jump, loop and call instructions",
+                    "I/O-port programming",
+                    "Addressing modes",
+                    "Arithmetical and logical instructions",
+                    "Stepper-motor interfacing",
+                    "DC-motor interfacing",
+                    "PWM generation using 8051"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "Microprocessor Architecture, Programming and Applications with 8085",
+                "authors": "Ramesh Gaonkar, Fifth Edition, Penram Publications"
+            },
+            {
+                "id": 2,
+                "title": "The 8051 Microcontroller and Embedded Systems",
+                "authors": "Mohammad Ali Mazidi and Janice Gillispie Mazidi, Pearson Education, 2003"
+            },
+            {
+                "id": 3,
+                "title": "Microprocessors and Microcontrollers",
+                "authors": "Sunil Mathur and Jeebananda Panda, PHI"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Understand the architecture and programming models of 8085 and 8051.",
+            "Know about the instruction sets of 8085 and 8051.",
+            "Learn the use of instruction sets in assembly-language programming of 8085 and 8051."
+        ]
+    },
+    {
+        "code": "EC-224",
+        "title": "Electromagnetic Field Theory",
+        "credits": {
+            "c": 4,
+            "l": 3,
+            "t": 1,
+            "p": 0
+        },
+        "semesters": [
+            4
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Introduction",
+                "topics": [
+                    "Fundamentals of vector algebra",
+                    "Scalar and vector fields",
+                    "Coordinate systems: rectangular, cylindrical and spherical",
+                    "Coordinate transformations",
+                    "Line, surface and volume integrals",
+                    "Gradient, divergence and curl of a vector and their physical significance"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Electrostatics",
+                "topics": [
+                    "Coulomb's law",
+                    "Electric-field intensity due to point charges",
+                    "Field due to continuous charge distributions on infinite and finite lines",
+                    "Electric field due to an infinite uniformly charged sheet",
+                    "Gauss's law and its applications",
+                    "Electric flux density",
+                    "Potential fields due to electric dipole",
+                    "Laplace's and Poisson's equations"
+                ]
+            },
+            {
+                "id": 3,
+                "title": "Magnetostatics",
+                "topics": [
+                    "Magnetic-field intensity due to finite and infinite current-carrying wires",
+                    "Magnetic-field intensity of a rectangular current loop",
+                    "Ampere's circuital law and its applications",
+                    "Biot-Savart's law",
+                    "Lorentz force equation for a moving charge",
+                    "Magnetic vector potential"
+                ]
+            },
+            {
+                "id": 4,
+                "title": "Time-Varying Electromagnetic Field",
+                "topics": [
+                    "Maxwell's equations in differential and integral vector form and their interpretations",
+                    "Continuity of currents",
+                    "Conduction and displacement current",
+                    "Boundary conditions",
+                    "Helmholtz equations",
+                    "Uniform plane waves in dielectric and conductor media",
+                    "Skin effect and depth of penetration",
+                    "Reflection and refraction of plane waves at boundaries for normal incidence",
+                    "Surface impedance",
+                    "Energy flow and Poynting theorem"
+                ]
+            },
+            {
+                "id": 5,
+                "title": "Transmission Line",
+                "topics": [
+                    "Transmission-line model",
+                    "Parameters and properties of transmission-line equations",
+                    "Reflections in transmission lines",
+                    "Voltage, current and impedance relations for open, short-circuit and matched lines",
+                    "Standing-wave ratio",
+                    "Impedance matching",
+                    "Quarter-wave and half-wave lines",
+                    "Single-stub and double-stub matching"
+                ]
+            }
+        ],
+        "textbooks": [
+            {
+                "id": 1,
+                "title": "Elements of Engineering Electromagnetics",
+                "authors": "Matthew N. O. Sadiku, Oxford University Press"
+            },
+            {
+                "id": 2,
+                "title": "Electromagnetic Waves and Radiating Systems",
+                "authors": "Jordan and Balmain, PHI, Second Edition"
+            },
+            {
+                "id": 3,
+                "title": "Engineering Electromagnetics",
+                "authors": "William Hayt, Tata McGraw-Hill"
+            },
+            {
+                "id": 4,
+                "title": "Electromagnetics",
+                "authors": "J. D. Kraus, McGraw-Hill"
+            }
+        ],
+        "refbooks": [],
+        "outcomes": [
+            "Describe fields using vector algebra and field transformation from one coordinate system to another.",
+            "Describe the force between charges, equipotential surfaces and electrostatic shielding/screening.",
+            "Describe the magnetic field due to a current element and the force on a charged particle due to a magnetic field.",
+            "Describe electromagnetic-wave phenomena and the power carried by an electromagnetic wave.",
+            "Understand how transmission-line theory bridges the gap between circuit theory and field theory."
+        ]
+    },
+    {
+        "code": "EC-225",
+        "title": "Linear Integrated Circuits Lab",
+        "credits": {
+            "c": 1,
+            "l": 0,
+            "t": 0,
+            "p": 2
+        },
+        "semesters": [
+            4
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Operational Amplifier Experiments",
+                "topics": [
+                    "Demonstrate the relationship between input and output in inverting and non-inverting configurations of OP-AMP 741",
+                    "Verify the function of OP-AMP as a summer and as a difference amplifier",
+                    "Perform differentiation using basic and practical OP-AMP circuits",
+                    "Perform integration using basic and practical OP-AMP circuits"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Filters, Waveforms and Signal Conditioning",
+                "topics": [
+                    "Study half-wave and full-wave rectifier circuits using OP-AMPs",
+                    "Design first-order Butterworth low-pass and high-pass filters and determine their frequency responses",
+                    "Plot the frequency response of a band-pass filter for a specified frequency range",
+                    "Design square-wave, triangular-wave and sawtooth-wave generators using OP-AMPs",
+                    "Design a Wien-bridge oscillator using OP-AMPs",
+                    "Study clipping and clamping circuits using operational amplifiers"
+                ]
+            }
+        ],
+        "textbooks": [],
+        "refbooks": [],
+        "outcomes": [
+            "Learn the basic applications of the operational amplifier.",
+            "Learn how to detect, amplify, store, create and manipulate signals using operational amplifiers.",
+            "Design and analyze the responses of IC-based circuits in power management, signal conditioning, and analog and digital communication."
+        ]
+    },
+    {
+        "code": "EC-226",
+        "title": "Analog Communication Lab",
+        "credits": {
+            "c": 1,
+            "l": 0,
+            "t": 0,
+            "p": 2
+        },
+        "semesters": [
+            4
+        ],
+        "branches": [
+            "ec"
+        ],
+        "units": [
+            {
+                "id": 1,
+                "title": "Analog Modulation Experiments",
+                "topics": [
+                    "Amplitude modulation and demodulation",
+                    "DSB-SC modulation and demodulation",
+                    "SSB-SC modulation and demodulation",
+                    "Frequency modulation and demodulation",
+                    "Observe and measure frequency deviation and modulation index",
+                    "Pre-emphasis and de-emphasis"
+                ]
+            },
+            {
+                "id": 2,
+                "title": "Pulse Modulation and Multiplexing Experiments",
+                "topics": [
+                    "PAM generation and reconstruction",
+                    "PWM generation and reconstruction",
+                    "PPM generation and reconstruction",
+                    "Verify the sampling theorem",
+                    "Time-division and frequency-division multiplexing",
+                    "Phase-locked loop"
+                ]
+            }
+        ],
+        "textbooks": [],
+        "refbooks": [],
+        "outcomes": [
+            "Design and implement AM- and FM-based analog communication systems.",
+            "Design and implement pulse-modulation systems.",
+            "Design and implement FDM and TDM systems.",
+            "Analyze the performance measures of analog communication systems."
+        ]
     }
 ]

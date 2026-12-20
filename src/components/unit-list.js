@@ -58,9 +58,9 @@ export default function UnitList(props) {
                 <Typography sx={{ m: 1, fontSize: 'larger', textAlign: 'center', width: '100%' }} className='push-container'>
                     📑Units
                 </Typography>
-                <Alert severity="info" sx={{ width: '100%', my: 2 }} className='push-container'>
+                {/* <Alert severity="info" sx={{ width: '100%', my: 2 }} className='push-container'>
                     Before an exam, always confirm the final syllabus with your professor.
-                </Alert>
+                </Alert> */}
                 {props.data && subject.units.map((unit, i, { length }) => {
                     // dt += 25
                     return (

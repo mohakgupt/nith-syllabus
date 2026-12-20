@@ -59,10 +59,10 @@ const semesters = [
     name: "2",
     code: 2
   },
-  // {
-  //   name: "3",
-  //   code: "3"
-  // },
+  {
+    name: "3",
+    code: 3
+  },
   // {
   //     name: "IV Semester",
   //     code: "4"
