@@ -3,7 +3,7 @@ import { Box } from "@mui/system";
 import HomeButton from "./back-button";
 import { Link, useLocation } from "react-router-dom";
 import { Typography, Card, Chip, Tooltip, IconButton } from "@mui/material";
-import { InfoOutline, Launch } from "@mui/icons-material";
+import { InfoOutlined, Launch } from "@mui/icons-material";
 
 export default function SharedTodoList(props) {
     // const keys = JSON.parse(useParams().keys.replaceAll("i", "ceq").replaceAll("b", "[").replaceAll("c", "]").replaceAll("q", '"').replaceAll("e", ","));
@@ -34,7 +34,7 @@ export default function SharedTodoList(props) {
         <Box sx={{ m: 2, maxWidth: '900px', mx: 'auto', px: 2 }}>
 
             <Typography sx={{ fontSize: 30, display: 'inline-block' }}>{name}</Typography>
-            <Tooltip title='External lists are view-only and cannot be edited. Click on TODO tab to edit and share your to-do list.' sx={{ mx: 2, fontSize: 'medium' }}><InfoOutline color="disabled" /></Tooltip>
+            <Tooltip title='External lists are view-only and cannot be edited. Click on TODO tab to edit and share your to-do list.' sx={{ mx: 2, fontSize: 'medium' }}><InfoOutlined color="disabled" /></Tooltip>
             {curator ? <Typography sx={{ color: 'lightgray' }}>Curator: {curator}</Typography> : ""}
             {description ? <Typography sx={{ color: 'lightgray' }}>Description: {description}</Typography> : ""}
             {!subjects.length ?

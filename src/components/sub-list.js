@@ -3,7 +3,6 @@ import { Box } from "@mui/system";
 import SearchBox from './search';
 import { Typography } from "@mui/material";
 import Filter from "./filter";
-import { Alert } from "@mui/material";
 
 export default function SubList(props) {
   document.title = "NIT Hamirpur Syllabus"

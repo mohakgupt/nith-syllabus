@@ -1,7 +1,7 @@
 import UnitCard from "./unit-card";
 import { Box } from "@mui/system";
 import { useParams } from "react-router-dom";
-import { Typography, Chip, Card, Alert, List, ListItem, ListItemText, ListItemButton } from "@mui/material";
+import { Typography, Chip, Card, List, ListItem, ListItemText, ListItemButton } from "@mui/material";
 import NotFound from "./404";
 
 export default function UnitList(props) {
